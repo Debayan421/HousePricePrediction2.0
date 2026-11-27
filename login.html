@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ASTRA — Sign in</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body class="auth-body">
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="grid-glow"></div>
+<main class="auth-layout">
+  <section class="brand-panel">
+    <a class="astra-wordmark" href="/">ASTRA<span>•</span></a>
+    <div class="brand-visual"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="logo-halo"><img src="{{ url_for('static', filename='astra-logo.png') }}" alt="ASTRA AI logo"></div></div>
+    <div class="brand-copy"><div class="eyebrow">INTELLIGENCE. REIMAGINED.</div><h1>See beyond<br><span>the numbers.</span></h1><p>AI-powered property insights, built to turn housing data into clearer decisions.</p></div>
+    <div class="brand-foot"><span class="live-dot"></span> ASTRA SYSTEMS <span class="foot-divider">/</span> PROPERTY INTELLIGENCE</div>
+  </section>
+  <section class="auth-side"><div class="auth-card">
+    <div class="mobile-brand">ASTRA<span>•</span></div><div class="eyebrow">WELCOME BACK</div><h2>Enter your orbit.</h2><p class="auth-subtitle">Sign in to continue to your intelligence workspace.</p>
+    <form id="auth-form" data-endpoint="/api/auth/login" data-mode="login">
+      <label class="input-label" for="email">Email address</label><div class="input-wrap"><span class="input-icon">✉</span><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+      <div class="label-row"><label class="input-label" for="password">Password</label><a href="/forgot-password">Forgot password?</a></div>
+      <div class="input-wrap"><span class="input-icon">⌑</span><input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required><button type="button" class="reveal-btn" data-reveal="password" aria-label="Show password">SHOW</button></div>
+      <div class="form-message" id="form-message" role="alert"></div>
+      <button class="primary-btn" type="submit"><span>Sign in securely</span><span class="btn-arrow">↗</span></button>
+    </form>
+    <div class="auth-switch">New to ASTRA? <a href="/register">Create an account <span>→</span></a></div>
+    <div class="security-note"><span>◈</span> Your workspace is protected by secure sessions.</div>
+  </div><div class="auth-bottom">ASTRA AI <span>•</span> A smarter view of property</div></section>
+</main>
+<div class="loading-screen" id="loading-screen" aria-hidden="true"><div class="loader-aura"></div><img src="{{ url_for('static', filename='astra-logo.png') }}" alt="ASTRA logo" class="loading-logo"><div class="loading-brand">ASTRA<span>•</span></div><div class="loading-status" id="loading-status">AUTHENTICATING SESSION</div><div class="loading-track"><span></span></div><div class="loading-caption">INITIALIZING PROPERTY INTELLIGENCE</div><div class="loading-particles"></div></div>
+<script src="{{ url_for('static', filename='auth.js') }}"></script></body></html>

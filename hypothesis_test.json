@@ -1,0 +1,7 @@
+{
+  "test": "Pearson correlation (exploratory)",
+  "feature": "Super_Area_SqFt",
+  "target": "Price_INR_Lakhs",
+  "pearson_r": 0.6350328922130882,
+  "interpretation": "Exploratory association in the supplied dataset; not evidence of causation or live-market accuracy."
+}
